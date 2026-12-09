@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>argonautikastoryandlore</title>
+<style>
+:root{color-scheme:dark;--bg:#080d18;--panel:#111b2d;--line:#263650;--muted:#9aabc4;--cyan:#67e8f9}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font-family:Inter,system-ui,Segoe UI,sans-serif;color:#f4f7fb;background:radial-gradient(ellipse at 50% 0%,#17314b 0%,#0b1423 42%,var(--bg) 78%);display:grid;place-items:center;padding:24px}
+main{width:min(760px,100%);text-align:center}
+.brand{display:flex;align-items:center;justify-content:center;gap:12px;font-weight:750;letter-spacing:.2px;font-size:clamp(18px,4vw,25px)}
+.logo{width:42px;height:42px;border:1px solid #3d6b7e;border-radius:14px;display:grid;place-items:center;color:var(--cyan);background:#10283a;font-size:22px}
+.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:3px;text-transform:uppercase;margin:54px 0 12px}
+h1{font-size:clamp(38px,8vw,64px);line-height:1.02;margin:0 0 14px;letter-spacing:-2px}
+.sub{color:var(--muted);margin:0 auto 30px;max-width:480px;line-height:1.6}
+.search{display:flex;gap:10px;padding:9px;background:#101c2e;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 60px #0006}
+input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:white;padding:12px;font-size:16px}
+button{border:0;border-radius:12px;background:var(--cyan);color:#07121c;font-weight:750;padding:0 20px;cursor:pointer}
+button:hover{filter:brightness(1.08)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+a.tile{color:#f4f7fb;text-decoration:none;background:#101b2c;border:1px solid var(--line);border-radius:16px;padding:20px 10px;transition:.18s}
+a.tile:hover{transform:translateY(-3px);border-color:#5ab8ca;background:#14243a}
+.tile b{display:block;margin-top:9px;font-size:14px}
+.symbol{font-size:24px;color:var(--cyan)}
+.note{color:#71839d;font-size:12px;margin-top:32px}
+@media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr)}.search{flex-direction:column}button{padding:13px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><div class="logo">⌁</div><span>argonautikastoryandlore</span></div>
+  <div class="eyebrow">Your web portal</div>
+  <h1>Explore the web.</h1>
+  <p class="sub">A clean place to start your next search, find useful sites, and explore.</p>
+  <form class="search" action="https://www.google.com/search" method="get">
+    <input name="q" type="search" placeholder="Search the web..." aria-label="Search the web" required>
+    <button type="submit">Search ↗</button>
+  </form>
+  <section class="grid" aria-label="Quick links">
+    <a class="tile" href="https://www.google.com/"><span class="symbol">⌕</span><b>Google</b></a>
+    <a class="tile" href="https://www.youtube.com/"><span class="symbol">▶</span><b>YouTube</b></a>
+    <a class="tile" href="https://www.wikipedia.org/"><span class="symbol">▤</span><b>Wikipedia</b></a>
+    <a class="tile" href="https://archive.org/"><span class="symbol">▣</span><b>Internet Archive</b></a>
+  </section>
+  <p class="note">Independent web portal · Search opens results on the selected search provider</p>
+</main>
+</body>
+</html>
